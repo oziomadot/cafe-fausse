@@ -1,0 +1,67 @@
+.home-container {
+    font-family: 'Segoe UI', sans-serif;
+    color: #333;
+    padding: 20px;
+  }
+  
+  .header {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .restaurant-name {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #8B0000; /* Rich red */
+  }
+  
+  .nav-links {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    font-weight: 500;
+    color: #444;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-links a:hover {
+    color: #8B0000;
+  }
+  
+  .hero-section {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 30px 0;
+    flex-wrap: wrap;
+  }
+  
+  .hero-image {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+    object-fit: cover;
+  }
+  
+  .info-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+  
+  .info-box {
+    background-color: #fdf0e6;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+  }
+  

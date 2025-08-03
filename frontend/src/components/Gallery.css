@@ -1,0 +1,55 @@
+.gallery-container {
+    padding: 40px 20px;
+    font-family: 'Georgia', serif;
+    max-width: 1000px;
+    margin: auto;
+    color: #333;
+  }
+  
+  .gallery-title {
+    text-align: center;
+    font-size: 2rem;
+    color: #056f35;
+    margin-bottom: 30px;
+  }
+  
+  .image-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  .gallery-img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+  }
+  
+  .gallery-img:hover {
+    transform: scale(1.05);
+  }
+  
+  .awards-section,
+  .reviews-section {
+    margin-top: 50px;
+    text-align: center;
+  }
+  
+  .awards-section ul {
+    list-style-type: square;
+    padding-left: 20px;
+    text-align: left;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .reviews-section blockquote {
+    font-style: italic;
+    margin: 20px auto;
+    max-width: 600px;
+  }
+  
